@@ -28,7 +28,7 @@ Vectorization: TF-IDF (Term Frequency–Inverse Document Frequency)
 Similarity Metric: Cosine Similarity
 💻 Installation & Usage
 # Clone the repository
-git clone https://github.com/your-username/netflix-recommender.git
+git clone https://github.com/Nikh56/Movie-recommendation.git
 
 # Navigate to project folder
 cd netflix-recommender
